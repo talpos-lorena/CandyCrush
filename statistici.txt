@@ -1,0 +1,6 @@
+=== Statistici Hangman Individual Adaptiv ===
+Jocuri totale: 100
+Rezolvate corect (OK): 100
+Nerezolvate (FAIL): 0
+Total încercări: 594
+Media încercărilor/joc: 5.94
