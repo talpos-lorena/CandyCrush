@@ -80,7 +80,7 @@ def run_game_adaptive(game):
 def main():
     input_file = "intrare.csv"
     if not os.path.exists(input_file):
-        print(f"❌ Fișierul '{input_file}' nu există! Creează-l cu coloanele: game_id;pattern_initial;cuvant_tinta")
+        print(f"Fișierul '{input_file}' nu există! Creează-l cu coloanele: game_id;pattern_initial;cuvant_tinta")
         return
 
     games = load_games(input_file)
@@ -111,10 +111,10 @@ def main():
         f.write(f"Total încercări: {total_attempts}\n")
         f.write(f"Media încercărilor/joc: {total_attempts / len(games):.2f}\n")
 
-    print(f"\n✅ Jocuri OK: {ok_count}/{len(games)}")
-    print(f"📊 Total încercări: {total_attempts}")
-    print("📁 Fișier rezultate: rezultate.csv")
-    print("📄 Fișier statistici: statistici.txt\n")
+    print(f"\n Jocuri OK: {ok_count}/{len(games)}")
+    print(f"Total încercări: {total_attempts}")
+    print("Fișier rezultate: rezultate.csv")
+    print("Fișier statistici: statistici.txt\n")
 
 if __name__ == "__main__":
     main()
